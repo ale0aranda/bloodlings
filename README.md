@@ -15,7 +15,7 @@ Comments at the top of each file explain the idea and tell you what to fix.
 An exercise either does not compile or fails its `test` block. Fix the code until the runner passes it.
 
 > [!WARNING]
-> Blood is pre-alpha and changes a lot. This course pins Blood 0.0.22.
+> Blood is pre-alpha and changes a lot. This course pins Blood 0.0.26.
 > Syntax that you learn here can change in a later Blood version.
 
 ## Before you start
@@ -58,7 +58,7 @@ Do these steps once. The commands work in Zsh and Bash.
    blood --version
    ```
 
-   The command prints a version, for example `blood 0.0.22`.
+   The command prints a version, for example `blood 0.0.26`.
 
 You do not need to install the pinned version yourself.
 `package.blood` pins the compiler, and `blood` downloads that version when it first runs in the Bloodlings folder.
